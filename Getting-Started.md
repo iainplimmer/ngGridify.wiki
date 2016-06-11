@@ -90,4 +90,4 @@ We can create a config object that we pass to the component, which will show two
             { column: 'email', display: 'Email', type: 'email' },
             { column: 'website', display: 'Link', type: 'link' }
             ]         
-        };
+    };
