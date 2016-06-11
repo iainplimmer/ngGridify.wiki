@@ -93,3 +93,18 @@ Finally, let's put that together in the config object that we would pass.....
             { column: 'website', display: 'Link', type: 'link' }
             ]         
     };
+
+**Adding a function to a row**
+You can add a button to each row that accepts a function, and some text. Let's take the following simple javascript function that just accepts the data from the row.... we also want to set the text on the button to be 'open'.... 
+
+    function openFunction(val) {
+        alert(val.name + ' has been clicked');
+    }
+
+We need to add it to our config file like so...
+
+    ....
+    itemClick : openFunction,
+    itemClickText : 'Open',
+    ....
+
