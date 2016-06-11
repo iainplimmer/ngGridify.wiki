@@ -1,4 +1,4 @@
-Welcome to the ngGridify wiki!
+# Welcome to the ngGridify wiki!
 
 ngGridify is a quick and easy way to show some data on the page, and be able to sort it, configure the columns and bind some sort of javascript function to a button on each line if you want to.
 
@@ -29,3 +29,57 @@ Notice that the component takes a 'config' object? More about that next
 
 **The Config Object**
 The config object contains the data, and any options that you want to apply to the component, such as whether to show paging, how many items appear on a single page, and the columns that are required to be built by the component; including their types.
+
+    var data = [{
+        "id": "fa7513d9-0979-491f-888e-83415ecbff9e",
+        "website": "http://www.google.com",
+        "age": 40,
+        "name": "Mclean Roth",
+        "gender": "male",
+        "email": "mcleanroth@kineticut.com",
+        "phone": "+1 (807) 421-3548"
+    },
+    {
+        "id": "dba1223a-1b26-459e-a5ed-13249fdcb2f3",
+        "website": "http://www.google.co.uk",
+        "age": 25,
+        "name": "Marisa Sexton",
+        "gender": "female",
+        "email": "marisasexton@kineticut.com",
+        "phone": "+1 (875) 579-3311"
+    },
+    {
+        "id": "49038024-5e57-4ec8-91ca-fd97facd9182",
+        "website": "http://www.google.es",
+        "age": 28,
+        "name": "Young Stanton",
+        "gender": "female",
+        "email": "youngstanton@kineticut.com",
+        "phone": "+1 (912) 584-3663"
+    },
+    {
+        "id": "d097362a-5e19-4403-b596-8c9888520d82",
+        "website": "http://www.iainplimmer.co.uk",
+        "age": 33,
+        "name": "Aline Baird",
+        "gender": "female",
+        "email": "alinebaird@kineticut.com",
+        "phone": "+1 (857) 479-2690"
+    }];
+
+    var config = {
+        data : data,
+        order : 'name', 
+        class : 'table',
+        itemClick : null,
+        itemClickText : null,
+        itemsPerPage: 2,
+        paging: true,
+        columns: [
+            { column: 'name', display: 'Name', type: 'text' }, 
+            { column: 'age', display: 'Age', type: 'number' },
+            { column: 'gender', display: 'Gender', type: 'text' },
+            { column: 'email', display: 'Email', type: 'email' },
+            { column: 'website', display: 'Link', type: 'link' }
+            ]         
+        };
