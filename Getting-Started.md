@@ -30,6 +30,8 @@ Notice that the component takes a 'config' object? More about that next
 **The Config Object**
 The config object contains the data, and any options that you want to apply to the component, such as whether to show paging, how many items appear on a single page, and the columns that are required to be built by the component; including their types.
 
+Let's say that we have this collection of data
+
     var data = [{
         "id": "fa7513d9-0979-491f-888e-83415ecbff9e",
         "website": "http://www.google.com",
@@ -66,6 +68,12 @@ The config object contains the data, and any options that you want to apply to t
         "email": "alinebaird@kineticut.com",
         "phone": "+1 (857) 479-2690"
     }];
+
+We can create a config object that we pass to the component, which will show two items per page, with the paging control, a default ordering of the 'name' column. Which is great; we can also 'type' our data and choose a different
+
+* **text|number** - shows the value on the page as it appears in the JSON data.
+* **email** - creates a 'mailto' link on the data.
+* **link** - you guessed it, creates a link with a new window target. 
 
     var config = {
         data : data,
