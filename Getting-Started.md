@@ -75,6 +75,8 @@ We can create a config object that we pass to the component, which will show two
 * **email** - creates a 'mailto' link on the data.
 * **link** - you guessed it, creates a link with a new window target. 
 
+Finally, let's put that together in the config object that we would pass.....
+
     var config = {
         data : data,
         order : 'name', 
